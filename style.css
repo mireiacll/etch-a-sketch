@@ -1,0 +1,23 @@
+#container {
+  width: 960px;
+  height: 960px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.square {
+  border: 1px solid black;
+  box-sizing: border-box;
+}
+
+button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
